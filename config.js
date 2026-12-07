@@ -14,13 +14,29 @@
  *  - Si prefieres Formspree u otro servicio, pon su URL en `endpoint`.
  */
 
+/**
+ * PROVEEDOR DE FORMULARIOS
+ *
+ * Opción 1 — FormSubmit (sin cuenta, pero HOY ESTÁ CAÍDO: devuelve 521)
+ *   endpoint: ''            → usa https://formsubmit.co/ajax/<email>
+ *
+ * Opción 2 — Web3Forms (funciona; clave gratuita en 1 minuto)
+ *   endpoint:  'https://api.web3forms.com/submit'
+ *   accessKey: 'tu-clave'   ← te la envían a tu email en web3forms.com
+ *
+ * Opción 3 — Formspree (requiere cuenta)
+ *   endpoint: 'https://formspree.io/f/tu-id'
+ */
+
 window.ORBITA = {
   // Tu email. Aquí llegan los contactos y los avisos de descarga.
-  email: '',
+  email: 'jva.ingenieria.construccion@gmail.com',
 
-  // Opcional: URL propia de un servicio de formularios (Formspree, Netlify...).
-  // Si está vacía, se usa FormSubmit con el email de arriba.
+  // URL del servicio de formularios. Vacío = FormSubmit.
   endpoint: '',
+
+  // Clave del servicio, si lo necesita (Web3Forms).
+  accessKey: '',
 
   // Si el envío falla, la descarga se permite igualmente (no bloquea al lector).
   permitirDescargaSiFalla: true,

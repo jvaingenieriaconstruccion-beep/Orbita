@@ -64,6 +64,7 @@
           _subject: cfg.asunto || 'Nuevo mensaje desde el sitio',
           _captcha: 'false',
           _template: 'table',
+          ...(cfg.accessKey ? { access_key: cfg.accessKey } : {}),
           origen: location.href,
           ...datos
         })
